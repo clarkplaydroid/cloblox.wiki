@@ -1,1 +1,1 @@
-sorry for some spelling mistakes im not too good at english
+sorry for some spelling mistakes in wikis im not too good at english
