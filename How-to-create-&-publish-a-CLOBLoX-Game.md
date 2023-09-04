@@ -64,4 +64,4 @@ Now you can play published games!
 
 4. Publish it!
 
-5. Now the game is published, you can now play games by downloading them. (seen in For people who downloaded the game section.)
+5. Now the game is published, you can now play games by downloading them. seen in [For people who downloaded the game](https://github.com/clarkplaydroid/cloblox/wiki/How-to-create-&-publish-a-CLOBLoX-Game#how-to-create-a-new-game-in-studio) section.
