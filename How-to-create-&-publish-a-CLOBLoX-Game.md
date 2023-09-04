@@ -40,7 +40,7 @@ There's one rule, **no exploiting in the client!**
 
 Then it plays your game!
 
-6. To publish, Click File > Save as > Type your game name at file name & save in different folder > You're done!
+6. To save game, Click File > Save as > Type your game name at file name & save in different folder > You're done!
 
 # For people who downloaded the game
 1. Download the game
@@ -53,4 +53,15 @@ Then it plays your game!
 
 `game.Players:CreateLocalPlayer(0)` `game.Players.LocalPlayer:LoadCharacter()` and `game:GetService("RunService"):Run()`
 
-Now you can play published games
+Now you can play published games!
+
+# How to publish your game?
+1. Open CLOBLoX Client or web version
+
+2. Click the Plus with a circle button
+
+3. Put the game name, description and game file. (must be *.rbxl)
+
+4. Publish it!
+
+5. Now the game is published, you can now play games by downloading them. (seen in For people who downloaded the game section.)
